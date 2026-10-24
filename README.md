@@ -35,15 +35,12 @@
 
 ---
 
-### 🔴 CLASSIFIED OPERATIONS [PROJECTS]
+### 🔴 FEATURED OPERATIONS [PROJECTS]
 
-| Operation ID | Threat Level | Primary Interface | Objective |
+| Operation ID | Status | Primary Interface | Objective |
 | :--- | :---: | :--- | :--- |
-| 📱 **[PemogramanMobile](https://github.com/MDIRAM/PemogramanMobile)** | `Code-Red` | `Dart` | Proyek pengembangan aplikasi mobile. |
-| 🎮 **[PRojekGameLibrary](https://github.com/MDIRAM/PRojekGameLibrary)** | `Angel-Class` | `Java` | Sistem manajemen *library* game. |
-| 📐 **[2D-3D-Kalkulus-2](https://github.com/MDIRAM/2D-3D-Kalkulus-2)** | `Catastrophe` | `C++` | Implementasi visualisasi dan perhitungan kalkulus. |
-| 📋 **[TierlistMu](https://github.com/MDIRAM/TierlistMu)** | `Warning` | `Java` | Aplikasi pembuatan *tier list*. |
-| 🌐 **[portofolio-2026](https://github.com/MDIRAM/portofolio-2026)** | `Secure` | `PHP` | Proyek portofolio web. |
+| 📱 **[PemogramanMobile](https://github.com/MDIRAM/PemogramanMobile)** | `Active` | `Dart / Flutter` | Aplikasi mobile cross-platform berbasis Flutter. |
+| 🎮 **[panduangame](https://github.com/MDIRAM/panduangame)** | `Completed` | `PHP` | Platform web panduan dan informasi video game. |
 
 ---
 
