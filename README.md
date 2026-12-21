@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Minimalist Dark Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=140&section=header&text=Muhamad%20Dika%20Ramadhan&fontSize=36&fontColor=FFFFFF&fontAlignY=42&desc=Full-Stack%20Web%20%26%20Mobile%20Developer&descAlignY=68&descColor=8B949E" width="100%"/>
+# Muhamad Dika Ramadhan
+<sub>You can call me **Deacon**</sub>
+
+**Full-Stack Web & Mobile Developer**
 
 [![GitHub](https://img.shields.io/badge/GitHub-MDIRAM-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/MDIRAM)
 [![Focus](https://img.shields.io/badge/Focus-Web_%26_Mobile-181717?style=for-the-badge&labelColor=0D1117&color=2F81F7)](https://github.com/MDIRAM)
@@ -31,7 +33,8 @@
 ![Flutter](https://img.shields.io/badge/Flutter-161B22?style=for-the-badge&logo=flutter&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-161B22?style=for-the-badge&logo=android-studio&logoColor=white)
 
-#### Tools & Environment
+#### Game Engine & Tools
+![Godot Engine](https://img.shields.io/badge/Godot_Engine-161B22?style=for-the-badge&logo=godot-engine&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=for-the-badge&logo=visual-studio-code&logoColor=white)
