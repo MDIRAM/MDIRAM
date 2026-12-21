@@ -1,57 +1,30 @@
 <div align="center">
 
-# Muhamad Dika Ramadhan
-**Computer Science Undergraduate · Full-Stack Web & Mobile Developer**
+<!-- Header Cyberpunk Style -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A050A,100:FF003C&height=180&section=header&text=MUHAMAD%20DIKA%20RAMADHAN&fontSize=38&fontColor=00F0FF&fontAlignY=38&desc=FULL-STACK%20WEB%20%26%20MOBILE%20DEVELOPER&descAlignY=62&descColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-MDIRAM-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MDIRAM)
-[![Status](https://img.shields.io/badge/Focus-Web_%26_Mobile_Development-0D1117?style=for-the-badge&color=2F81F7)](https://github.com/MDIRAM)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF003C&center=true&vCenter=true&width=600&lines=SYSTEM_ONLINE+%2F%2F+MDIRAM;FULL-STACK+WEB+%26+MOBILE+DEV;CLEAN+CODE.+SCALABLE+ARCHITECTURE.)](https://github.com/MDIRAM)
+
+<br>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-MDIRAM-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=FF003C)](https://github.com/MDIRAM)
+[![Status](https://img.shields.io/badge/STATUS-ONLINE-0D1117?style=for-the-badge&logo=matrix&logoColor=00F0FF&labelColor=181717)](https://github.com/MDIRAM)
 
 </div>
-
-
-### Tech Stack
-
-#### Programming Languages
-![Python](https://img.shields.io/badge/Python-181717?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-181717?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-181717?style=for-the-badge&logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-181717?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=for-the-badge&logo=javascript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-181717?style=for-the-badge&logo=php&logoColor=white)
-
-#### Web & Backend Development
-![React](https://img.shields.io/badge/React-181717?style=for-the-badge&logo=react&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-181717?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-181717?style=for-the-badge&logo=css3&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-181717?style=for-the-badge&logo=fastapi&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-181717?style=for-the-badge&logo=mariadb&logoColor=white)
-
-#### Mobile Development
-![Flutter](https://img.shields.io/badge/Flutter-181717?style=for-the-badge&logo=flutter&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-181717?style=for-the-badge&logo=android-studio&logoColor=white)
-
-#### Tools & Environment
-![Git](https://img.shields.io/badge/Git-181717?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-181717?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-181717?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-181717?style=for-the-badge&logo=figma&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-181717?style=for-the-badge&logo=linux&logoColor=white)
 
 ---
 
-### Featured Project
+### `// SYSTEM_PROFILE`
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **WGH Entertainment** | Cross-platform mobile editorial news & review application with dedicated REST API backend and admin dashboard. | `Flutter` `FastAPI` `MariaDB` `Docker` |
-
----
-
-### GitHub Overview
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MDIRAM&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MDIRAM&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117)
-
-</div>
+```json
+{
+  "operator": "MDIRAM",
+  "role": "Full-Stack Web & Mobile Developer",
+  "focus": [
+    "Cross-Platform Mobile Applications",
+    "Modern Frontend Interfaces",
+    "RESTful Backend Architecture"
+  ],
+  "core_languages": ["Python", "C++", "Java", "Dart", "JavaScript", "PHP"],
+  "status": "Building clean, scalable software."
+}
